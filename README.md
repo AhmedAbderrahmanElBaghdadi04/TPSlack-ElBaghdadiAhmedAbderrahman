@@ -1,6 +1,6 @@
 # TPSlack-ElBaghdadiAhmedAbderrahman
 
-TP Jenkins : **Intégration Slack** — EL BAGHDADI Ahmed Abderrahman (module DevOps, M. Kouissi Mohamed).
+TP Jenkins : **Intégration Slack** — EL BAGHDADI Ahmed Abderrahman, AMMARI Soufiane et AMAZIANE Adam (module DevOps, M. Kouissi Mohamed).
 
 Le travail du TP (Jenkinsfile avec notifications Slack, captures d'exécution et rapport) se trouve sur la branche :
 
