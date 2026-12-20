@@ -1,7 +1,7 @@
 # TPSlack-ElBaghdadiAhmedAbderrahman — TP Jenkins : Intégration Slack
 
 **Branche du TP :** `SlackPipeLine-ElBaghdadiAhmedAbderrahman`
-**Étudiant :** EL BAGHDADI Ahmed Abderrahman
+**Étudiants :** EL BAGHDADI Ahmed Abderrahman, AMMARI Soufiane, AMAZIANE Adam
 **Encadrant :** M. Kouissi Mohamed
 **Module :** Intégration continue / DevOps
 
