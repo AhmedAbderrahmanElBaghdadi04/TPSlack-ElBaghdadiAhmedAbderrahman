@@ -1,6 +1,6 @@
 # Rapport — TP Jenkins : Intégration Slack
 
-**Étudiant :** EL BAGHDADI Ahmed Abderrahman
+**Étudiants :** EL BAGHDADI Ahmed Abderrahman, AMMARI Soufiane, AMAZIANE Adam
 **Encadrant :** M. Kouissi Mohamed
 **Date :** décembre 2026
 **Branche :** `SlackPipeLine-ElBaghdadiAhmedAbderrahman`
